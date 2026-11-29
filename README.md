@@ -142,11 +142,30 @@
 
 ---
 
-### 📊 GitHub Stats
 
-![](https://github-readme-stats.shion.dev/api?username=delulu-Subh&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=delulu-Subh&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=delulu-Subh&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+### 📊 GitHub Stats & Trophies
+
+<!-- Profile Signal + Streak -->
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=delulu-Subh&theme=github-dark&mode=dark" alt="Subham's Profile Signal" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=delulu-Subh&theme=nightowl&hide_border=true&cache_seconds=86400" alt="Subham's GitHub Streak" width="49%" />
+</p>
+
+<!-- Language Stack -->
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=delulu-Subh&theme=github-dark&mode=dark" alt="Subham's Language Stack" width="90%" />
+</p>
+
+<!-- Full Profile Signal -->
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=delulu-Subh&theme=github-dark&mode=dark" alt="Subham's GitHub Statistics" width="90%" />
+</p>
+
+<!-- Contribution Activity -->
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=delulu-Subh&theme=github-dark&mode=dark" alt="Subham's Contribution Activity" width="90%" />
+</p>
+
 
 ---
 

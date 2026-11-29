@@ -142,7 +142,6 @@
 
 ---
 
-
 ### 📊 GitHub Stats & Trophies
 
 <!-- Profile Signal + Streak -->
@@ -153,19 +152,18 @@
 
 <!-- Language Stack -->
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=delulu-Subh&theme=github-dark&mode=dark" alt="Subham's Language Stack" width="90%" />
+  <img src="https://www.gitskins.com/api/section/stack?username=delulu-Subh&theme=github-dark&mode=dark" alt="Subham's Language Stack" width="100%" />
 </p>
 
 <!-- Full Profile Signal -->
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=delulu-Subh&theme=github-dark&mode=dark" alt="Subham's GitHub Statistics" width="90%" />
+  <img src="https://www.gitskins.com/api/section/stats?username=delulu-Subh&theme=github-dark&mode=dark" alt="Subham's GitHub Statistics" width="100%" />
 </p>
 
 <!-- Contribution Activity -->
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=delulu-Subh&theme=github-dark&mode=dark" alt="Subham's Contribution Activity" width="90%" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=delulu-Subh&theme=github-dark&mode=dark" alt="Subham's Contribution Activity" width="100%" />
 </p>
-
 
 ---
 

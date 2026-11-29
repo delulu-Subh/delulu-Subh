@@ -9,6 +9,42 @@
 ---
 
 ### 🚀 About Me
+
+<table>
+<tr> <td width="35%" align="center" valign="middle">
+<img src="https://avatars.githubusercontent.com/u/181435927?v=4&s=512" width="550" alt="Subham Dey"/>
+<h3>SUBHAM DEY</h3>
+<sub>LEVEL 01 · AI/ML DEVELOPER</sub> <br>
+<sub>CLASS : COMPUTER SCIENCE</sub>
+</td>
+<td width="65%" valign="middle">
+  
+###  🎓 CHARACTER ATTRIBUTES
+
+**INT** · Artificial Intelligence & Machine Learning
+
+<img src="https://img.shields.io/badge/AI%20%2F%20ML-Active-238636?style=for-the-badge"/>
+
+**DEX** · Software Engineering
+
+<img src="https://img.shields.io/badge/Development-Active-238636?style=for-the-badge"/>
+
+**WIS** · Research & Learning
+
+<img src="https://img.shields.io/badge/Research-Exploring-8957e5?style=for-the-badge"/>
+
+**CHA** · Collaboration & Leadership
+
+<img src="https://img.shields.io/badge/Collaboration-Open-1f6feb?style=for-the-badge"/>
+
+**CURRENT QUEST**
+
+`Regression Models` · `LLMs` · `AI Automation`
+
+</td>
+</tr>
+</table>
+
 <table>
 <tr>
 <td width="50%" valign="top">

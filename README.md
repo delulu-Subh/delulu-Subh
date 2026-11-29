@@ -48,53 +48,45 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-
+  
 #### 🔭 Currently Building
 
-<small>**Regression Models & AI Automation**</small>
+**Regression Models & AI Automation**
 
-<pre><small>
-◈ Focus     → Regression Models
-◈ Stack     → LLMs + Advanced ML Pipelines
-◈ Objective → Scalable AI-driven Solutions
-◈ Status    → 🟢 Active Development
-</small></pre>
+- **Focus:** Regression models and LLM-powered ML pipelines.
+- **Goal:** Scalable, AI-driven solutions.
+- **Status:** 🟢 Active Development
 
-<hr>
-
-#### 🤝 Open to Collaborate
-
-<small>**Let's build something impactful.**</small>
-
-- <small>**AI/ML Projects** – Neural networks, intelligent systems and production-oriented ML.</small>
-- <small>**Open Source** – Meaningful contributions to community-driven projects.</small>
-- <small>**Startup Ventures** – Early-stage ideas and 0→1 product development.</small>
-- <small>**Research** – Exploring emerging AI applications and research opportunities.</small>
-
-</td>
-<td width="50%" valign="top">
+---
 
 #### 🌱 Currently Learning
 
 **Technical Development**
 
-<small>Building a stronger foundation in software engineering and modern technologies.</small>
+Building a stronger foundation in software engineering and modern technologies.
 
-- <small>**DSA** — University of Colorado Boulder</small>
-- <small>**Frontend** — React + Tailwind CSS</small>
-- <small>**System Design** — Advanced Architecture</small>
-
-<hr>
+- **DSA** — University of Colorado Boulder
+- **Frontend** — React + Tailwind CSS
+- **System Design** — Advanced Architecture
 
 **Business & Strategy**
 
-<small>Developing skills beyond engineering, with an emphasis on management, leadership and innovation.</small>
+Developing skills beyond engineering, with an emphasis on management, leadership and innovation.
 
-- <small>**Project Management** — IBM</small>
-- <small>**Strategic Leadership** — UIUC</small>
-- <small>**Design Thinking & Entrepreneurship** — UVA, Maryland</small>
+- **Project Management** — IBM
+- **Strategic Leadership** — UIUC
+- **Design Thinking & Entrepreneurship** — UVA, Maryland
 
-</td>
+---
+
+#### 🤝 Open to Collaborate
+
+**Let's build something impactful.**
+
+- **AI/ML Projects** – Neural networks, intelligent systems and production-oriented ML.
+- **Open Source** – Meaningful contributions to community-driven projects.
+- **Startup Ventures** – Early-stage ideas and 0→1 product development.
+- **Research** – Exploring emerging AI applications and research opportunities.
 </tr>
 </table>
 

@@ -87,6 +87,7 @@ Developing skills beyond engineering, with an emphasis on management, leadership
 - **Open Source** – Meaningful contributions to community-driven projects.
 - **Startup Ventures** – Early-stage ideas and 0→1 product development.
 - **Research** – Exploring emerging AI applications and research opportunities.
+  
 </tr>
 </table>
 

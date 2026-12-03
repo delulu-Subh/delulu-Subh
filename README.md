@@ -193,6 +193,16 @@ Developing skills beyond engineering, with an emphasis on management, leadership
   <img src="https://www.gitskins.com/api/section/heatmap?username=delulu-Subh&theme=github-dark&mode=dark" alt="Subham's Contribution Activity" width="100%" />
 </p>
 
+
+<!-- Living Koi -->
+<p align="center">
+  <img src="koi/koi.gif"
+       width="256"
+       alt="Subham's GitHub Activity Koi"/>
+  <br/>
+  <sub>Swimming through my GitHub journey · <a href="https://github.com/yalongwastaken/git-koi">Git Koi</a></sub>
+</p>
+
 ---
 
 #### ✍️ Random Dev Quote

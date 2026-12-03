@@ -171,16 +171,6 @@ Developing skills beyond engineering, with an emphasis on management, leadership
 ---
 
 ### 📊 GitHub Stats & Trophies
-
-<!-- Living Koi -->
-<p align="center">
-  <img src="koi/koi.gif"
-       width="256"
-       alt="Subham's GitHub Activity Koi"/>
-  <br/>
-  <sub>Swimming through my GitHub journey · <a href="https://github.com/yalongwastaken/git-koi">Git Koi</a></sub>
-</p>
-
 <!-- Profile Signal + Streak -->
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=delulu-Subh&theme=github-dark&mode=dark" alt="Subham's Profile Signal" width="49%" />
@@ -200,6 +190,15 @@ Developing skills beyond engineering, with an emphasis on management, leadership
 <!-- Contribution Activity -->
 <p align="center">
   <img src="https://www.gitskins.com/api/section/heatmap?username=delulu-Subh&theme=github-dark&mode=dark" alt="Subham's Contribution Activity" width="100%" />
+</p>
+
+<!-- Living Koi -->
+<p align="center">
+  <img src="koi/koi.gif"
+       width="256"
+       alt="Subham's GitHub Activity Koi"/>
+  <br/>
+  <sub>Swimming through my GitHub journey · <a href="https://github.com/yalongwastaken/git-koi">Git Koi</a></sub>
 </p>
 
 ---
